@@ -95,6 +95,19 @@ class Field extends \Magento\Framework\View\Element\Template
     }
 
     /**
+     * CSS class controlling field width in the form grid:
+     * field-width-25 | field-width-50 | field-width-75 | field-width-100
+     *
+     * Always full width here; modules (e.g. Alekseon_WidgetForms) can change it via plugin.
+     *
+     * @return string
+     */
+    public function getWidthClass(): string
+    {
+        return 'field-width-100';
+    }
+
+    /**
      * @inheritDoc
      */
     protected function _prepareLayout()
