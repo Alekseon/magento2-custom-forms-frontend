@@ -55,7 +55,7 @@ class Field extends \Magento\Framework\View\Element\Template
         }
         $frontendBlocks = $frontendInputTypeConfig->getFrontendBlocks();
         $frontendBlock = [];
-        $frontendInputBlock = $attribute->getAttributeExtraParam('frontend_input_block');
+        $frontendInputBlock = (string) $attribute->getAttributeExtraParam('frontend_input_block');
 
         if (isset($frontendBlocks['default'])) {
             $frontendBlock = $frontendBlocks['default'];
