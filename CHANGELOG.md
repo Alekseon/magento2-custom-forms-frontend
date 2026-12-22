@@ -10,6 +10,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ### Added
 ### Removed
 
+## [100.2.5] - 2026-12-22
+### Fixed
+- PHP 8.5 compatibility: null is no longer used as an array offset for fields without `frontend_input_block` and for an empty select value ([#5](https://github.com/Alekseon/magento2-custom-forms-frontend/pull/5))
+
 ## [100.2.4] - 2026-12-01
 ### Changed
 ### Fixed
