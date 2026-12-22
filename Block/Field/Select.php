@@ -32,7 +32,7 @@ class Select extends \Alekseon\CustomFormsFrontend\Block\Field\Text
     public function getValue()
     {
         $options = $this->getOptions();
-        $value = parent::getValue();
+        $value = parent::getValue() ?? '';
         if (isset($options[$value])) {
             return $options[$value];
         }
